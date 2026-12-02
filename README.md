@@ -1,3 +1,3 @@
-# git-clone-practice
+Hello from GitHub
 Hiba Yakoubi
 Edited on GitHub
